@@ -13,10 +13,10 @@ disable 'tabla'
 drop 'tabla'
 
 DDL
-put 'table','key','family:column','value'
-get 'table','key'[,'family:column'] scan 'table',{COLUMNS=>'family'}
-delete 'table','key','family:column'
-deleteall 'table','key'
+put 'table','key','family:column','value'   
+get 'table','key'[,'family:column'] scan 'table',{COLUMNS=>'family'}   
+delete 'table','key','family:column'   
+deleteall 'table','key'   
 
 spark-shell --master local[1]   
 val path = "file:///data/wordcount.txt"   
