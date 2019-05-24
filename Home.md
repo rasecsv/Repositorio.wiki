@@ -18,6 +18,9 @@ delete 'table','key','family:column'
 deleteall 'table','key'
 
 spark-shell --master local[1]   
+val path = "file:///data/wordcount.txt"
+val path = "hdfs://node-master1jpgM:9820/data/wordcount.txt"
+//HDFS/HDFS Summary/NameNode/
 val rdd = sc.textFile("/FileStore/tables/wordcount.txt")   
 val wordcounter = rdd.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey((valueA, valueB) => valueA + valueB)   
 
