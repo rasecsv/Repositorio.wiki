@@ -1,3 +1,4 @@
+CREATE TABLE student_05 (name string, gender string, age int, class int, score int) row format delimited fields terminated by ',' stored as textfile;   
 LOAD DATA LOCAL PATH
 
 list_namespace list
