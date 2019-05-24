@@ -14,7 +14,9 @@ drop 'tabla'
 
 DDL
 put 'table','key','family:column','value'   
-get 'table','key'[,'family:column'] scan 'table',{COLUMNS=>'family'}   
+get 'table','key'[,'family:column']   
+scan 'table',{COLUMNS=>'family'}   
+scan 'cga_ingo', {STARTROW=>'123002','LIMIT'=>2}   
 delete 'table','key','family:column'   
 deleteall 'table','key'   
 
